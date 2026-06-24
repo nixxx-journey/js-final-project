@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/43b1511724.js" crossorigin="anonymous"></script>
+    <title>Movies</title>
+</head>
+
+<body>
+    <nav>
+        <div class="nav__bg">
+            <img src="logo.jpg" alt="">
+        </div>
+        <div class="nav__bar">
+            <div class="logo">Movies Search</div>
+            <ul class="nav__links">
+                <li class="nav__link">
+                    <a href="#">Home</a>
+                </li>
+                <li class="nav__link">
+                    <a href="#">Search Movie</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <div class="content__wrapper">
+        <h1 class="content__title">Search for Movies</h1>
+        <div class="input__wrap">
+            <input type="text" placeholder="Search Movies...">
+            <div class="search__wrapper">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </div>
+    </div>
+
+    <section id="search">
+        <div class="container">
+            <div class="row">
+                <div id="filter" class="section__wrapper">
+                    <h1 class="search__info">Search results:</h1>
+                    <select id="sort" onchange="sortMovies(event)">
+                        <option value="" disabled selected>Sort</option>
+                        <option value="A_TO_Z">Title seach A to Z</option>
+                        <option value="Z_TO_A">Title search Z to A</option>
+                        <option value="NEWEST_TO_OLDEST">Newest to Oldest</option>
+                        <option value="OLDEST_TO_NEWEST">Oldest to Newest</option>
+                    </select>
+                </div>
+                <div class="movies__list">
+                    <div class="movies">
+                        <div class="movie">
+                            <figure class="movies__img--wrapper">
+                                <img class="movie__img" src="" alt="">
+                            </figure>
+                            <div class="movie__title">Title</div>
+                            <div class="movie__year">Year</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row footer__row">
+                <div class="footer__wrapper">
+                    <h3 class="footer__title">Movies Search</h3>
+                    <div class="footer__links">
+                        <a class="footer__link" href="#">Home</a>
+                        <a class="footer__link" href="#">Search Movies</a>
+                    </div>
+                    <p class="copyright">Copyright © 2026</p>
+                </div>
+                <figure class="footer__img--wrapper">
+                    <img class="footer__bg" src="logo.jpg" alt="">
+                </figure>
+
+            </div>
+        </div>
+    </footer>
+
+
+
+
+</body>
+
+<script src="index.js"></script>
+
+</html>
