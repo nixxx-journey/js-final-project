@@ -17,7 +17,7 @@ if (sort === 'NEWEST_TO_OLDEST') {
 movies.sort((a, b) =>{
     const yearA = parseInt(a.Year, 10)
     const yearB = parseInt(b.Year, 10)
-    return yearA - yearB
+    return yearB - yearA
 })
 }
 
@@ -25,7 +25,7 @@ if (sort === 'OLDEST_TO_NEWEST') {
 movies.sort((a, b) =>{
     const yearA = parseInt(a.Year, 10)
     const yearB = parseInt(b.Year, 10)
-    return yearB - yearA
+    return yearA - yearB
 })
 }
 
@@ -53,5 +53,31 @@ setTimeout(() => {
 renderMovies();
 })
 
+const moviesSearch = document.getElementById("moviesSearch");
+
+moviesSearch.addEventListener("keyup", e => {
+    const currentValue = e.target.value.toLowerCase();
+
+    const movies = document.querySelectorAll(".movie");
+
+    movies.forEach(movie => {
+        const titleElement = movie.querySelector(".movie__title");
 
 
+        let title = "";
+
+        if (titleElement && titleElement.textContent) {
+            title = titleElement.textContent;
+        }
+
+
+        title = String(title).toLowerCase();
+
+
+        if (title.indexOf(currentValue) !== -1) {
+            movie.style.display = "block";
+        } else {
+            movie.style.display = "none";
+        }
+    });
+});
